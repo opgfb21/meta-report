@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+config/meta_tokens.json
+monitoring_state.json
+custom_report_params.json
+*.log
+*.pid
